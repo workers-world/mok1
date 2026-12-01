@@ -42,9 +42,15 @@ name: CI
 on:
   push:
     branches: ["dev_*"]
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
   pull_request:
-    branches: ["master"]
+    branches: ["master", "dev_*"]
     types: [opened, synchronize, reopened, ready_for_review]
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
