@@ -1,0 +1,815 @@
+{
+  "meta": {
+    "version": 1,
+    "nodeCount": 31,
+    "edgeCount": 57,
+    "languages": [
+      "typescript"
+    ],
+    "scopes": [
+      {
+        "prefix": "",
+        "label": "",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "cloudflare.config.ts",
+      "name": "cloudflare.config.ts",
+      "kind": "file",
+      "path": "cloudflare.config.ts",
+      "span": "L1-L55",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ab7823c8940450d63cfd89e8a1e61a3e2ed10319f6f00b6a3e9a7ddd91aa3c0c",
+      "chars": 1091,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/env.ts",
+      "name": "env.ts",
+      "kind": "file",
+      "path": "src/env.ts",
+      "span": "L1-L15",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6f59d8dac90acfb4a09881da9d6d8cafb9e0e0499aeb6f36d7b2e943611b54e3",
+      "chars": 382,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/env.ts#Env",
+      "name": "Env",
+      "kind": "interface",
+      "path": "src/env.ts",
+      "span": "L7-L14",
+      "signature": "interface Env",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "5ed50f7358024f7283a162dc3e88cfa17a0af77f6ea27d3047c0e1ad4319d1ed",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/index.ts",
+      "name": "index.ts",
+      "kind": "file",
+      "path": "src/index.ts",
+      "span": "L1-L43",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2b9dc482bd63070543e03a9a37e94515c4f82939eb19da4bd5ab81fb56813a0c",
+      "chars": 1301,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/services/browser-cases.ts",
+      "name": "browser-cases.ts",
+      "kind": "file",
+      "path": "src/services/browser-cases.ts",
+      "span": "L1-L123",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "41fa033435fe3d0edcfad9104bc751f32b1554c53098e118b4f0882a21dae397",
+      "chars": 3555,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/services/browser-cases.ts#BrowserCaseId",
+      "name": "BrowserCaseId",
+      "kind": "type",
+      "path": "src/services/browser-cases.ts",
+      "span": "L7-L7",
+      "signature": "type BrowserCaseId = 'markdown-example' | 'markdown-hn' | 'pdf-html' | 'screenshot-example';",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3c828cbb3c240fbc605a6266b6c2ad12372b7d0d57de57827569efc752e84b86",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/services/browser-cases.ts#BrowserCaseOutcome",
+      "name": "BrowserCaseOutcome",
+      "kind": "interface",
+      "path": "src/services/browser-cases.ts",
+      "span": "L20-L29",
+      "signature": "interface BrowserCaseOutcome",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b7d27a03044bf1ee9106179856a9f5d74aaf583cc050326fe8c5806f4d4abe87",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/services/browser-cases.ts#isBrowserCaseId",
+      "name": "isBrowserCaseId",
+      "kind": "function",
+      "path": "src/services/browser-cases.ts",
+      "span": "L16-L18",
+      "signature": "function isBrowserCaseId(raw: string): raw is BrowserCaseId",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "76838488c7c3b544823d202ff299e3ca93cf02633992a5c8222c3eda0c4e4574",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/services/browser-cases.ts#passCheck",
+      "name": "passCheck",
+      "kind": "function",
+      "path": "src/services/browser-cases.ts",
+      "span": "L41-L67",
+      "signature": "function passCheck(result: BrowserActionResult): boolean",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "7b423d4d7b9296d825a3ec6cfaa657bde9ec0a1cebcda64dd6d7bff2b09758e6",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/services/browser-cases.ts#runBrowserCase",
+      "name": "runBrowserCase",
+      "kind": "function",
+      "path": "src/services/browser-cases.ts",
+      "span": "L69-L122",
+      "signature": "async function runBrowserCase(env: Env, id: BrowserCaseId): Promise<BrowserCaseOutcome>",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "53c52436934c51fff2ef872b7b3388259efc3252d0b9b6a9095f2e41f3b8e5de",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/services/browser-cases.ts#summarize",
+      "name": "summarize",
+      "kind": "function",
+      "path": "src/services/browser-cases.ts",
+      "span": "L31-L39",
+      "signature": "function summarize(result: BrowserActionResult): BrowserCaseOutcome['summary']",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "e5d8969a34eca602db626fc3682d9ce51fd1076330cd2240793603cc8d9656ea",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/golden/_harness/ai-binding-mock.ts",
+      "name": "ai-binding-mock.ts",
+      "kind": "file",
+      "path": "test/golden/_harness/ai-binding-mock.ts",
+      "span": "L1-L36",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "692bd962faa5433d62950c721ccd23fa15b4503058a36b35473361c7842b5021",
+      "chars": 916,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock",
+      "name": "AiBindingMock",
+      "kind": "class",
+      "path": "test/golden/_harness/ai-binding-mock.ts",
+      "span": "L7-L22",
+      "signature": "class AiBindingMock",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "74a8e0e748447d8a54ac5fb24b027f47f55ecb11e96d30de9019ba878668cbec",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock.capturedOptions",
+      "name": "capturedOptions",
+      "kind": "method",
+      "path": "test/golden/_harness/ai-binding-mock.ts",
+      "span": "L19-L21",
+      "signature": "capturedOptions(): unknown",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e375ec70fad250a8a915491b5ce16e1a9cb55fe87eec98f97eec01731f979494",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "AiBindingMock"
+    },
+    {
+      "id": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock.run",
+      "name": "run",
+      "kind": "method",
+      "path": "test/golden/_harness/ai-binding-mock.ts",
+      "span": "L10-L17",
+      "signature": "async run( _model: string, _inputs: Record<string, unknown>, options?: unknown, ): Promise<{ response: string }>",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "24585632424a9df8a0971e372007c1b55070277f2cfb7ba083664eaefc4025aa",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "AiBindingMock"
+    },
+    {
+      "id": "test/golden/_harness/ai-binding-mock.ts#expectDetachedRunThrows",
+      "name": "expectDetachedRunThrows",
+      "kind": "function",
+      "path": "test/golden/_harness/ai-binding-mock.ts",
+      "span": "L25-L35",
+      "signature": "async function expectDetachedRunThrows( run: ( model: string, inputs: Record<string, unknown>, options?: unknown, ) => Promise<unknown>, ): Promise<void>",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "31254485ef4ddd29836c66823bb77a65381ec09f8a97b800e3840117539171cf",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/golden/browser-run/runBrowserAction.test.ts",
+      "name": "runBrowserAction.test.ts",
+      "kind": "file",
+      "path": "test/golden/browser-run/runBrowserAction.test.ts",
+      "span": "L1-L84",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a9230712147bbb7a2c090c7aef8eaf75382f5560301045b203a201c22b6e456d",
+      "chars": 3129,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/golden/email-rule/llm-circuit-skip.test.ts",
+      "name": "llm-circuit-skip.test.ts",
+      "kind": "file",
+      "path": "test/golden/email-rule/llm-circuit-skip.test.ts",
+      "span": "L1-L47",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e6e4594781ea8613f7da61e0098f09c9ba0e38927c00cdb4cb4396ee8d61ea53",
+      "chars": 1463,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/golden/invest-rss/chat-invest-client.test.ts",
+      "name": "chat-invest-client.test.ts",
+      "kind": "file",
+      "path": "test/golden/invest-rss/chat-invest-client.test.ts",
+      "span": "L1-L41",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "5253a9f874e54a5362013e399c17c85925c74951a51ff1f6992b207e7c31dc58",
+      "chars": 1643,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/golden/llm-gateway/callAiModel-binding.test.ts",
+      "name": "callAiModel-binding.test.ts",
+      "kind": "file",
+      "path": "test/golden/llm-gateway/callAiModel-binding.test.ts",
+      "span": "L1-L31",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "967911b48e8fee396835cb83330fc2691d0e9aa06dc35b3830f5ce3ad005a35e",
+      "chars": 1234,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/health.test.ts",
+      "name": "health.test.ts",
+      "kind": "file",
+      "path": "test/health.test.ts",
+      "span": "L1-L11",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6c8cec1a9f3fb603c08c1d36d4427cf70e481a2890b7a132fb7834db388e46fc",
+      "chars": 363,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/lockfile-sync.test.ts",
+      "name": "lockfile-sync.test.ts",
+      "kind": "file",
+      "path": "test/lockfile-sync.test.ts",
+      "span": "L1-L63",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1180feb622585277e4716444e74cc5e512c88723901a63dd63b4da54aff23235",
+      "chars": 2108,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/lockfile-sync.test.ts#loadJson",
+      "name": "loadJson",
+      "kind": "function",
+      "path": "test/lockfile-sync.test.ts",
+      "span": "L25-L27",
+      "signature": "function loadJson<T>(path: string): T",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "ff491a7327681d4d8fc9eab15ef97a3453f5b19e57ab2baf35e10097df131eb5",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/lockfile-sync.test.ts#Lockfile",
+      "name": "Lockfile",
+      "kind": "type",
+      "path": "test/lockfile-sync.test.ts",
+      "span": "L9-L23",
+      "signature": "type Lockfile = { packages?: { ''?: { dependencies?: Record<string, string>; devDependencies?: Record<string, string>; }; [key: string]: | { version?: string; dependencies?: Record<string, string>; devDependencies?: Record<string, string>; } | undefined; }; };",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "5c45d97c3daf6dd3b2c95a7be79d3685e14de64abbbc0aae19cb21af10842c5f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/lockfile-sync.test.ts#Manifest",
+      "name": "Manifest",
+      "kind": "type",
+      "path": "test/lockfile-sync.test.ts",
+      "span": "L4-L7",
+      "signature": "type Manifest = { dependencies?: Record<string, string>; devDependencies?: Record<string, string>; };",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "f8c31122a5c29b19ad6633976eb0d58a7c8707512dedcab81be40c1bb0ae46a8",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/lockfile-sync.test.ts#trailingVersion",
+      "name": "trailingVersion",
+      "kind": "function",
+      "path": "test/lockfile-sync.test.ts",
+      "span": "L30-L34",
+      "signature": "function trailingVersion(spec: string): string | undefined",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "b2a5fd1864d8e8a6dca79e80d02599f3b342a7ba6c7753bac91e3b4a80616bcf",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/worker-actions-pins.test.ts",
+      "name": "worker-actions-pins.test.ts",
+      "kind": "file",
+      "path": "test/worker-actions-pins.test.ts",
+      "span": "L1-L94",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "5f110b439aa88364eb0a1bc3a1ab70f02d7121a3d071006cffd2788bdc8599cf",
+      "chars": 3477,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/worker-actions-pins.test.ts#collectPins",
+      "name": "collectPins",
+      "kind": "function",
+      "path": "test/worker-actions-pins.test.ts",
+      "span": "L27-L38",
+      "signature": "function collectPins(): PinHit[]",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "809e0fc3471e6cbac462b5a236b610dce31ef77ffbc59821ead0337d39e69abe",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "test/worker-actions-pins.test.ts#PinHit",
+      "name": "PinHit",
+      "kind": "type",
+      "path": "test/worker-actions-pins.test.ts",
+      "span": "L25-L25",
+      "signature": "type PinHit = { file: string; pin: string };",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "4425ae3aa7209d75cbc26c7e0f1a800c299df3c6ec25a299079feaa2880d5231",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "vitest.config.ts",
+      "name": "vitest.config.ts",
+      "kind": "file",
+      "path": "vitest.config.ts",
+      "span": "L1-L17",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9a6b23821e4ca6e35e5125e836853d74530985c4dc3d2d26b3a5ed8c7c93b149",
+      "chars": 523,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "wrangler.config.ts",
+      "name": "wrangler.config.ts",
+      "kind": "file",
+      "path": "wrangler.config.ts",
+      "span": "L1-L10",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "72e2b69812c0af78a74428dd7191e223154293b10821db2b63413b72d2c54cfb",
+      "chars": 241,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "cloudflare.config.ts",
+      "target": "cf/config",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/env.ts",
+      "target": "src/env.ts#Env",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/env.ts",
+      "target": "framework_sdk_worker/secrets",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "src/services/browser-cases.ts#isBrowserCaseId",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "src/services/browser-cases.ts#runBrowserCase",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "framework_sdk_worker/auth",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "framework_sdk_worker/hono",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "hono",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "src/env.ts",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/index.ts",
+      "target": "src/services/browser-cases.ts",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts",
+      "target": "src/services/browser-cases.ts#BrowserCaseId",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts",
+      "target": "src/services/browser-cases.ts#BrowserCaseOutcome",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts",
+      "target": "src/services/browser-cases.ts#isBrowserCaseId",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts",
+      "target": "src/services/browser-cases.ts#passCheck",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts",
+      "target": "src/services/browser-cases.ts#runBrowserCase",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts",
+      "target": "src/services/browser-cases.ts#summarize",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts",
+      "target": "framework_sdk_worker/browser",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts",
+      "target": "src/env.ts",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts#runBrowserCase",
+      "target": "src/services/browser-cases.ts#passCheck",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/services/browser-cases.ts#runBrowserCase",
+      "target": "src/services/browser-cases.ts#summarize",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/_harness/ai-binding-mock.ts",
+      "target": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/_harness/ai-binding-mock.ts",
+      "target": "test/golden/_harness/ai-binding-mock.ts#expectDetachedRunThrows",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/_harness/ai-binding-mock.ts",
+      "target": "vitest",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock",
+      "target": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock.capturedOptions",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock",
+      "target": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock.run",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/browser-run/runBrowserAction.test.ts",
+      "target": "framework_sdk_worker/browser",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/browser-run/runBrowserAction.test.ts",
+      "target": "vitest",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/email-rule/llm-circuit-skip.test.ts",
+      "target": "framework_sdk_worker/ai/client",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/email-rule/llm-circuit-skip.test.ts",
+      "target": "framework_sdk_worker/resilience/circuit-breaker",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/email-rule/llm-circuit-skip.test.ts",
+      "target": "vitest",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/invest-rss/chat-invest-client.test.ts",
+      "target": "framework_sdk_worker/ai/client",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/invest-rss/chat-invest-client.test.ts",
+      "target": "vitest",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/llm-gateway/callAiModel-binding.test.ts",
+      "target": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock.capturedOptions",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "test/golden/llm-gateway/callAiModel-binding.test.ts",
+      "target": "test/golden/_harness/ai-binding-mock.ts#expectDetachedRunThrows",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/llm-gateway/callAiModel-binding.test.ts",
+      "target": "framework_sdk_worker/ai",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/llm-gateway/callAiModel-binding.test.ts",
+      "target": "test/golden/_harness/ai-binding-mock.ts",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/llm-gateway/callAiModel-binding.test.ts",
+      "target": "vitest",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/golden/llm-gateway/callAiModel-binding.test.ts",
+      "target": "test/golden/_harness/ai-binding-mock.ts#AiBindingMock",
+      "relation": "references",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/health.test.ts",
+      "target": "src/index.ts",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/health.test.ts",
+      "target": "vitest",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/lockfile-sync.test.ts",
+      "target": "test/lockfile-sync.test.ts#loadJson",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/lockfile-sync.test.ts",
+      "target": "test/lockfile-sync.test.ts#trailingVersion",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/lockfile-sync.test.ts",
+      "target": "test/lockfile-sync.test.ts#loadJson",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/lockfile-sync.test.ts",
+      "target": "test/lockfile-sync.test.ts#Lockfile",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/lockfile-sync.test.ts",
+      "target": "test/lockfile-sync.test.ts#Manifest",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/lockfile-sync.test.ts",
+      "target": "test/lockfile-sync.test.ts#trailingVersion",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/lockfile-sync.test.ts",
+      "target": "node:fs",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/lockfile-sync.test.ts",
+      "target": "vitest",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/worker-actions-pins.test.ts",
+      "target": "test/worker-actions-pins.test.ts#collectPins",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/worker-actions-pins.test.ts",
+      "target": "test/worker-actions-pins.test.ts#collectPins",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/worker-actions-pins.test.ts",
+      "target": "test/worker-actions-pins.test.ts#PinHit",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/worker-actions-pins.test.ts",
+      "target": "node:child_process",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/worker-actions-pins.test.ts",
+      "target": "node:fs",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/worker-actions-pins.test.ts",
+      "target": "node:path",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "test/worker-actions-pins.test.ts",
+      "target": "vitest",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "vitest.config.ts",
+      "target": "vitest/config",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "wrangler.config.ts",
+      "target": "wrangler/experimental-config",
+      "relation": "imports",
+      "confidence": "extracted"
+    }
+  ]
+}
