@@ -32,7 +32,7 @@ function summarize(result: BrowserActionResult): BrowserCaseOutcome['summary'] {
     if (!result.ok) {
         return undefined;
     }
-    if (result.action === 'markdown') {
+    if ('text' in result) {
         return `textLen=${result.text.length}`;
     }
     return `bytes=${result.bytes.byteLength};ct=${result.contentType}`;
@@ -42,7 +42,7 @@ function passCheck(result: BrowserActionResult): boolean {
     if (!result.ok) {
         return false;
     }
-    if (result.action === 'markdown') {
+    if ('text' in result) {
         return result.text.length > 0;
     }
     if (result.action === 'pdf') {
@@ -55,15 +55,17 @@ function passCheck(result: BrowserActionResult): boolean {
             head[3] === 0x46
         );
     }
-    // png
-    const head = new Uint8Array(result.bytes.slice(0, 4));
-    return (
-        result.bytes.byteLength > 0 &&
-        head[0] === 0x89 &&
-        head[1] === 0x50 &&
-        head[2] === 0x4e &&
-        head[3] === 0x47
-    );
+    if (result.action === 'screenshot') {
+        const head = new Uint8Array(result.bytes.slice(0, 4));
+        return (
+            result.bytes.byteLength > 0 &&
+            head[0] === 0x89 &&
+            head[1] === 0x50 &&
+            head[2] === 0x4e &&
+            head[3] === 0x47
+        );
+    }
+    return false;
 }
 
 export async function runBrowserCase(env: Env, id: BrowserCaseId): Promise<BrowserCaseOutcome> {
