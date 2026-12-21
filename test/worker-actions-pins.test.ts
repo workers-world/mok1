@@ -38,9 +38,10 @@ function collectPins(): PinHit[] {
 }
 
 describe('worker-actions reusable workflow pins', () => {
-    it('ci / planning-release / sync-default-branch share one published-style pin', () => {
+    it('ci / planning-release / rematch / sync-default-branch share one published-style pin', () => {
         const pins = collectPins();
         expect(pins.map((p) => p.file).sort()).toEqual([
+            '.github/workflows/ci-transient-rematch.yml',
             '.github/workflows/ci.yml',
             '.github/workflows/planning-release.yml',
             '.github/workflows/sync-default-branch.yml',
