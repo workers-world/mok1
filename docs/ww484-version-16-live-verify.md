@@ -1,5 +1,5 @@
-# WW-484 Version 16 live-verify fixture
+# WW-484 Version 16 live-verify 夹具说明
 
-Documentation-only note for the Version 16 live verify of [WW-484](https://linear.app/drone01/issue/WW-484) / [sch1#136](https://github.com/workers-world/sch1/issues/136) ([mok1#215](https://github.com/workers-world/mok1/issues/215)).
+仅文档说明：[WW-484](https://linear.app/drone01/issue/WW-484) / [sch1#136](https://github.com/workers-world/sch1/issues/136)（[mok1#215](https://github.com/workers-world/mok1/issues/215)）Version 16 live verify 相关记录。
 
-This change was opened from the current dev-track branch `dev_00_04_00` on 2026-11-27. It does not change production defaults, wrangler bindings, or execution-provider settings, and it is not a Release.
+本变更于 2026-11-27 从当前 dev 轨分支 `dev_00_04_00` 开出。不修改生产默认值、wrangler bindings、execution-provider 设置，且非 Release。
