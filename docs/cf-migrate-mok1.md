@@ -8,7 +8,7 @@
 |------|------------|------|
 | **`cloudflare.config.ts`** | **主配置**：Worker 名、入口、`compatibilityDate`、bindings、observability 等；Preview 用 `ctx.isPreview` 分支 | `cf dev` / `cf deploy` / `cf previews deploy` |
 | **`wrangler.config.ts`** | **Bundler 侧**：`uploadSourceMaps` 等 | `cf` 委托 Wrangler bundler 时 |
-| **`wrangler.toml`** | **保留不动**：对照 + 回滚；`wrangler tail` 等仍可能读它 | 非 `cf *` 主路径 |
+| **`wrangler.toml`** | **已删除**：应用配置只留 `cloudflare.config.ts`；回滚靠 git revert | — |
 | **`package.json` scripts** | 门户见下表；实现 wrangler↔cf 在 `deploy:upload`（SDK bin） | npm / Builds |
 | **`.cloudflare/`** | 构建产物；**gitignore** | 本地 / Builds |
 
@@ -40,7 +40,7 @@
    - Deploy：**`npm run deploy:remote`** 或 **`npm run deploy:cf`**
    - Preview：**`npm run preview:remote`**
    - 之后 wrangler→cf **只改仓内实现**，勿再改 Dashboard 裸 `npx wrangler deploy` / `npx cf deploy`
-6. **回滚**：删 `cloudflare.config.ts` / `wrangler.config.ts`；upload 层自动回到 wrangler
+6. **回滚**：`git revert` 该仓迁移提交（toml 已删，勿再双轨）
 
 ## mok1 本轮结果
 
