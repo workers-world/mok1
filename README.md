@@ -20,6 +20,10 @@ npm run dev           # cf dev
 
 Wrangler → `cf` 试点与 **Builds 门户脚本**（`deploy:remote` / `preview:remote`）见 [docs/cf-migrate-mok1.md](docs/cf-migrate-mok1.md)。
 
+## Eval harness
+
+`test/eval/run-wave1-matrix.test.ts` 用 SDK `runEvalMatrix` 跑 3 条投资链 + 2 条 sch1 修单 fixture。需 `framework_sdk_worker` ≥ 0.4.78（含 `evaluation/harness`）；旧 pin 上该用例 skip。
+
 ## 黄金案例
 
 见 [`test/golden/README.md`](test/golden/README.md)。新增案例：在对应 Worker 子目录加 `*.test.ts` 并登记 `manifest.yaml`。
