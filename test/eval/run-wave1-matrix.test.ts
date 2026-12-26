@@ -4,10 +4,19 @@
  */
 import { describe, expect, it } from 'vitest';
 
+/** Avoid Vite resolving subpath exports at transform time (see package exports pin). */
+const dynamicImport = new Function('specifier', 'return import(specifier)') as (
+    specifier: string,
+) => Promise<unknown>;
+
 async function loadHarness() {
     try {
-        const harness = await import('framework_sdk_worker/evaluation/harness');
-        const suite = await import('framework_sdk_worker/evaluation/wave1-suite');
+        const harness = await dynamicImport(
+            'framework_sdk_worker/evaluation/harness',
+        );
+        const suite = await dynamicImport(
+            'framework_sdk_worker/evaluation/wave1-suite',
+        );
         return { harness, suite };
     } catch {
         return null;
