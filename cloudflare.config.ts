@@ -45,7 +45,9 @@ export default defineConfig((ctx) => {
 		worker: {
 			...shared,
 			observability: {
-				enabled: true,
+				logs: {
+					enabled: false,
+				},
 				traces: {
 					enabled: true,
 				},
