@@ -9,7 +9,7 @@ import { bindings, defineConfig } from "cf/config";
 export default defineConfig((ctx) => {
 	const shared = {
 		name: "mok1",
-		compatibilityDate: "2026-11-01" as const,
+		compatibilityDate: "2027-01-01" as const,
 		compatibilityFlags: ["new_module_registry"],
 		entrypoint: "src/index.ts",
 		workersDev: false,
